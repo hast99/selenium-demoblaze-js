@@ -18,27 +18,6 @@ https://www.demoblaze.com/
 
 ---
 
-## 🎯 Cakupan Pengujian
-
-### Registrasi Pengguna
-
-* Registrasi pengguna baru
-* Validasi pesan sukses registrasi
-
-### Login Pengguna
-
-* Login menggunakan akun yang valid
-* Verifikasi pengguna berhasil masuk ke sistem
-
-### Transaksi Pembelian
-
-* Menambahkan produk ke keranjang
-* Verifikasi produk pada keranjang belanja
-* Melakukan checkout
-* Verifikasi transaksi berhasil
-
----
-
 ## 📂 Struktur Project
 
 ```bash
@@ -61,41 +40,6 @@ selenium-demoblaze-js/
 ├── .gitignore
 └── README.md
 ```
-
----
-
-## 🏗️ Arsitektur Framework
-
-Framework ini menggunakan konsep **Page Object Model (POM)** untuk meningkatkan maintainability dan reusability script automation.
-
-### Folder Pages
-
-#### HomePage.js
-
-Berisi locator dan fungsi yang berhubungan dengan:
-
-* Registrasi pengguna
-* Login pengguna
-* Pemilihan produk
-* Navigasi halaman
-
-#### CartPage.js
-
-Berisi locator dan fungsi yang berhubungan dengan:
-
-* Keranjang belanja
-* Checkout produk
-* Verifikasi transaksi
-
-### Folder Helpers
-
-#### utils.js
-
-Berisi fungsi-fungsi bantuan yang dapat digunakan kembali, seperti:
-
-* Setup browser
-* Explicit wait
-* Helper function lainnya
 
 ---
 
@@ -145,55 +89,7 @@ npm run test:regression
 ### Menjalankan File Test Tertentu
 
 ```bash
-npx mocha tests/2_login.test.js --timeout 40000
-```
-
----
-
-## 🏷️ Kategori Test
-
-Framework ini mendukung pengelompokan test menggunakan tag.
-
-### Smoke Test
-
-```javascript
-it("Login berhasil [@smoke]", async () => {
-   ...
-});
-```
-
-### Sanity Test
-
-```javascript
-it("Verifikasi halaman profil [@sanity]", async () => {
-   ...
-});
-```
-
-### Regression Test
-
-```javascript
-it("Checkout berhasil [@regression]", async () => {
-   ...
-});
-```
-
----
-
-## 📊 Assertion
-
-Framework menggunakan library **Chai Assertion** untuk melakukan validasi hasil pengujian.
-
-Contoh:
-
-```javascript
-expect(actualResult).to.equal(expectedResult);
-```
-
-atau
-
-```javascript
-expect(alertMessage).to.contain("Product added");
+npx mocha tests/2_login.test.js
 ```
 
 ---
@@ -210,40 +106,8 @@ expect(alertMessage).to.contain("Product added");
 
 ---
 
-## ✅ Fitur Framework
-
-* Selenium WebDriver
-* JavaScript (ES6)
-* Page Object Model (POM)
-* Smoke Testing
-* Sanity Testing
-* Regression Testing
-* Reusable Function
-* Explicit Wait
-* Modular Structure
-* Mudah Dikembangkan
-
----
-
 ## 👨‍💻 Author
 
 **Hafidh Syahputra**
 
-Quality Assurance Engineer
-
-Keahlian:
-
-* Manual Testing
-* API Testing
-* Automation Testing
-* Performance Testing
-
-GitHub:
-https://github.com/hast99
-
-LinkedIn:
-https://www.linkedin.com/in/hafidh-syahputra/
-
----
-
-⭐ Jika project ini bermanfaat, jangan lupa berikan Star pada repository ini.
+QA Engineer
